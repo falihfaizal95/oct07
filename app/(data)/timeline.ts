@@ -166,7 +166,7 @@ export const timeline: Timeline = {
   finale: {
     message: "Three years ago, I never thought a simple conversation in AP Bio would turn into this. We've been through so much – from those late night FaceTimes about school to surviving long distance between Oxford and Athens. We've argued, we've laughed, we've grown. And through it all, you've been my person. Thank you for putting up with my bullshit, for coming to Athens to get drunk with me and my friends, and for always being there even when it was hard. I can't wait to see what the next three years bring us. I love you, Samaira. — Falih",
     quote: "The best love is the kind that awakens the soul and makes us reach for more, that plants a fire in our hearts and brings peace to our minds. And that's what you've given me. — Falih Faizal",
-    surpriseHref: "/assets/showasurprise.MP4"
+    surpriseHref: undefined
   }
 };
 

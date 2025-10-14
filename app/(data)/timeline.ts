@@ -127,8 +127,8 @@ export const timeline: Timeline = {
       yearLabel: "Year 3 (October 7, 2024 - October 7, 2025)",
       summary: "This year has been about growth, support, and building our future together. We've faced challenges head-on, celebrated each other's achievements, and grown stronger as a couple. Through every high and low, we've been each other's constant source of love and support.",
       song: { 
-        label: "Growth Song - Example", 
-        spotifyUrl: "https://open.spotify.com/track/example" 
+        label: "Opposite - Sabrina Carpenter", 
+        spotifyUrl: "https://open.spotify.com/track/3kfm2z6r8u1n2l8xyeei0c" 
       },
       photos: [
         {

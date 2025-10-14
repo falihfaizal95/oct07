@@ -9,6 +9,7 @@ A modern, scroll-based timeline website built with Next.js 14, TypeScript, Tailw
 
 ## ✨ Features
 
+
 - **Modern Design**: Custom color palette with smooth animations
 - **Fully Responsive**: Optimized for desktop, tablet, and mobile devices
 - **Smooth Animations**: Framer Motion powered scroll-triggered animations

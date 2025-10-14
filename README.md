@@ -1,23 +1,23 @@
-# 💕 Our Story — Interactive Timeline Website
+# Interactive Timeline Website
 
-A beautiful, scroll-based timeline website celebrating **3 years of love** between Falih and Samaira. Built with Next.js 14, TypeScript, Tailwind CSS, and Framer Motion.
+A modern, scroll-based timeline website built with Next.js 14, TypeScript, Tailwind CSS, and Framer Motion. Features smooth animations, responsive design, and interactive photo galleries.
 
-![Our Story Preview](https://img.shields.io/badge/Status-Ready%20to%20Deploy-green)
+![Status](https://img.shields.io/badge/Status-Production%20Ready-green)
 ![Next.js](https://img.shields.io/badge/Next.js-14-black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3-cyan)
 
 ## ✨ Features
 
-- **🎨 Beautiful Design**: Soft pink/cream aesthetic with smooth animations
-- **📱 Responsive**: Works perfectly on desktop, tablet, and mobile
-- **🎭 Smooth Animations**: Framer Motion powered scroll-triggered animations
-- **🎵 Music Integration**: Spotify embeds and HTML5 audio support
-- **📸 Photo Gallery**: Polaroid-style photo cards with modal views
-- **🎯 Interactive Navigation**: Sticky timeline navigation with smooth scrolling
-- **🎊 Confetti Effects**: Celebration animations for special moments
-- **♿ Accessible**: Full keyboard navigation and screen reader support
-- **📊 Data-Driven**: Easy content management through timeline data
+- **Modern Design**: Custom color palette with smooth animations
+- **Fully Responsive**: Optimized for desktop, tablet, and mobile devices
+- **Smooth Animations**: Framer Motion powered scroll-triggered animations
+- **Music Integration**: Spotify embeds and HTML5 audio support
+- **Photo Gallery**: Polaroid-style photo cards with modal views
+- **Interactive Navigation**: Sticky timeline navigation with smooth scrolling
+- **Confetti Effects**: Celebration animations for special moments
+- **Accessible**: Full keyboard navigation and screen reader support
+- **Data-Driven**: Easy content management through TypeScript data files
 
 ## 🚀 Quick Start
 
@@ -81,7 +81,7 @@ our-story/
 └── README.md               # This file
 ```
 
-## 🖼️ Adding Your Photos
+## 🖼️ Adding Photos
 
 ### Option 1: Replace Placeholder Images
 1. **Navigate to the assets folder:**
@@ -90,15 +90,15 @@ our-story/
    ```
 
 2. **Replace the SVG placeholders** with your actual photos:
-   - `y1-first-meeting.jpg` - Your first meeting photo
-   - `y1-early-days.jpg` - Early relationship photos
-   - `y1-first-date.jpg` - First date memories
-   - `y2-santa-house.jpg` - Santa's House photo
-   - `y2-city-rooftop.jpg` - City rooftop moments
-   - `y2-tropical-vacation.jpg` - Vacation photos
-   - `y2-indoor-moment.jpg` - Intimate indoor moments
-   - `y3-anniversary-celebration.jpg` - Anniversary celebrations
-   - `y3-supporting-each-other.jpg` - Supporting each other
+   - `y1-first-meeting.jpg`
+   - `y1-early-days.jpg`
+   - `y1-first-date.jpg`
+   - `y2-santa-house.jpg`
+   - `y2-city-rooftop.jpg`
+   - `y2-tropical-vacation.jpg`
+   - `y2-indoor-moment.jpg`
+   - `y3-anniversary-celebration.jpg`
+   - `y3-supporting-each-other.jpg`
 
 3. **Recommended image specs:**
    - **Size**: 400x500px (4:5 aspect ratio)
@@ -159,16 +159,16 @@ All content is managed in `app/(data)/timeline.ts`:
 ```typescript
 export const timeline: Timeline = {
   couple: {
-    you: "Falih",
-    partner: "Samaira", 
-    startedOn: "2022-10-07",
-    anniversary: "2025-10-07"
+    you: "Your Name",
+    partner: "Partner Name", 
+    startedOn: "YYYY-MM-DD",
+    anniversary: "YYYY-MM-DD"
   },
   years: [
-    // Your year data here
+    // Year data here
   ],
   finale: {
-    message: "Your heartfelt message...",
+    message: "Your message...",
     quote: "Optional quote",
     surpriseHref: "/surprise"
   }
@@ -180,11 +180,11 @@ Edit the favorites section in the same file:
 
 ```typescript
 export const favorites = {
-  foods: ["Asian Food 🍜", "Indian Food 🍛"],
-  artists: ["Sabrina Carpenter 🎤"],
-  places: ["Atlanta, GA 🏙️"],
-  activities: ["Road Trips 🚗"],
-  insideJokes: ["That one time we got lost 🗺️"]
+  foods: ["Food 1", "Food 2"],
+  artists: ["Artist 1", "Artist 2"],
+  places: ["Place 1", "Place 2"],
+  activities: ["Activity 1", "Activity 2"],
+  insideJokes: ["Joke 1", "Joke 2"]
 }
 ```
 
@@ -389,6 +389,6 @@ If you love this project:
 
 ---
 
-**Made with ❤️ for Falih & Samaira**
+**Built with Next.js, TypeScript, and Tailwind CSS**
 
-*Celebrating 3 years of love, laughter, and beautiful memories together.*
+*A modern timeline website template for showcasing memories and milestones.*

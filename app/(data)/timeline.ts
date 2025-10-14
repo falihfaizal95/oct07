@@ -128,7 +128,7 @@ export const timeline: Timeline = {
       summary: "This year has been about growth, support, and building our future together. We've faced challenges head-on, celebrated each other's achievements, and grown stronger as a couple. Through every high and low, we've been each other's constant source of love and support.",
       song: { 
         label: "Opposite - Sabrina Carpenter", 
-        spotifyUrl: "https://open.spotify.com/track/51pQ7vY7WXyekjQeFmo6Zv" 
+        spotifyUrl: "https://open.spotify.com/track/4M8uDc0FqXqTl6qC2qJ7vD" 
       },
       photos: [
         {
